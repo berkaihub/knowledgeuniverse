@@ -6,6 +6,8 @@ Your Markdown notes as a 3D universe you can fly through. Folders become galaxie
 
 ![version](https://img.shields.io/badge/version-1.0.0-blue) ![platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS-lightgrey) ![license](https://img.shields.io/badge/license-MIT-green)
 
+![Knowledge Universe: your Markdown notes as a universe you can fly through](screenshots/hero.png)
+
 ## Download
 
 | Platform | File | Folder |
@@ -17,6 +19,14 @@ Your Markdown notes as a 3D universe you can fly through. Folders become galaxie
 Installation steps, checksums and the Windows security prompt are explained in [`win/README.md`](win/README.md). For the Mac, the installation and the first start of the app (it is not notarized by Apple) are explained in [`mac/README.md`](mac/README.md).
 
 ## Screenshots
+
+![See how your ideas connect](screenshots/connect.png)
+
+![One vault, three ways to see it](screenshots/views.png)
+
+![Plain Markdown files in your own folder](screenshots/markdown.png)
+
+### In the app
 
 ![Universe view](screenshots/universe.png)
 
