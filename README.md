@@ -8,6 +8,9 @@ Your Markdown notes as a 3D universe you can fly through. Folders become galaxie
 
 ![Knowledge Universe: your Markdown notes as a universe you can fly through](screenshots/hero.png)
 
+> [!WARNING]
+> **Use at your own risk.** Knowledge Universe is a first version (1.0.0). It can create, edit, move and delete the files in the folder you open. Back up your notes before you use it. There is no warranty and no guaranteed support. Please read [Disclaimer](#disclaimer) before you install.
+
 ## Download
 
 | Platform | File | Folder |
@@ -61,6 +64,17 @@ Installation steps, checksums and the Windows security prompt are explained in [
 - **Windows:** Windows 10 or 11, 64-bit. The Microsoft Edge WebView2 runtime is needed (preinstalled on Windows 11; on Windows 10 the installer downloads it from Microsoft if it is missing).
 - **macOS:** macOS 11 or newer, on Apple Silicon or Intel. The app uses the WebKit engine that comes with macOS, nothing else needs to be installed.
 - A graphics driver with WebGL support for the 3D views.
+
+## Disclaimer
+
+- **No warranty.** The app is provided "as is", as set out in the [MIT License](LICENSE). You are responsible for your system and your data.
+- **Back up your notes.** Deleting inside the app moves items to the hidden `.trash` folder of your notes folder, but this does not replace a backup.
+- **Not code signed.** The Windows files are not code signed and the Mac app is not notarized by Apple, so your system shows a warning on the first start. Only continue if you downloaded the file from this page, and compare the checksum in `SHA256SUMS.txt` if you want to be sure.
+- **Independent project.** Not affiliated with Microsoft, Apple or any other company. Product names mentioned belong to their owners.
+
+## Price and terms
+
+Knowledge Universe costs nothing and will stay free. There are no ads, no paid tier and no in-app purchases.
 
 ## License
 
