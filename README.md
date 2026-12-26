@@ -23,6 +23,8 @@ Installation steps, checksums and the Windows security prompt are explained in [
 
 ## Screenshots
 
+![Universe, galaxy, planet: from your whole folder down to one note](screenshots/levels.png)
+
 ![See how your ideas connect](screenshots/connect.png)
 
 ![One vault, three ways to see it](screenshots/views.png)
@@ -32,6 +34,11 @@ Installation steps, checksums and the Windows security prompt are explained in [
 ### In the app
 
 ![Universe view](screenshots/universe.png)
+
+| Galaxy: one area | Planet: one subfolder with its notes |
+| --- | --- |
+| ![Inside the Programming galaxy](screenshots/galaxy.png) | ![Inside the Web planet](screenshots/planet.png) |
+| ![Inside the Science galaxy](screenshots/galaxy-science.png) | ![Inside the Space planet](screenshots/planet-space.png) |
 
 | | |
 | --- | --- |
